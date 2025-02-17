@@ -2,62 +2,61 @@
 This section defines the basic idea of your game, including its name, genre, and overall goals. Think about what makes your game unique and what players will focus on.  
 
 **Game Title**: Ali-Instruments  
-**Genre**: Survival (e.g., Casual, Puzzle, Platformer)  
-**Core Objective**: Collect resources, defeat enemies (e.g., Solve puzzles, defeat enemies, complete tasks)  
-**Theme/Goal**: Music, exploration (e.g., Environmental awareness, survival, exploration)  
-**Main Gameplay Focus**: Exploration (e.g., Exploration, combat, puzzle-solving)
+**Genre**: Survival 
+**Core Objective**: Collect resources, defeat enemies 
+**Theme/Goal**: Music, exploration 
+**Main Gameplay Focus**: Exploration
 
 ---
 #### **1. Player Control**  
 This section describes how the player controls the game and interacts with the world. Consider the controls, perspective, and key actions that drive the gameplay.  
-In this game, you control a **[character or role]**.  
-- **Controller Type**: Keyboard (e.g., keyboard, mouse, gamepad, touchscreen)  
-- **Perspective**: Top Down (e.g., first-person, third-person, side-scroller, isometric, top-down)  
-- **Basic Actions**: Walk, Interact, Attack (e.g., walk, jump, pick up objects, interact with the environment)  
-- **Special Interactions**: Crafting (e.g., use items, open doors, talk to NPCs)
+In this game, you control an alien.  
+- **Controller Type**: Keyboard 
+- **Perspective**: Top Down  
+- **Basic Actions**: Walk, Interact, Attack, Collect
+- **Special Interactions**: Crafting
 ---
 #### **2. Game Mechanics**  
 Game mechanics are the systems and rules that guide player actions. This section helps you define the core actions players will take to achieve their goals and how they interact with the game.  
 
-- **Core Mechanics**: Movement, attacking (e.g., jumping, running, shooting, solving puzzles)  
-- **Resources**: Intrument Parts, Health (e.g., inventory items, health, stamina, points)  
+- **Core Mechanics**: Movement, attacking  
+- **Resources**: Instrument Parts, Health
 - **Rules**:  
-  - **Resource Usage**: Parts are used to make instruments (e.g., how health is consumed, how points are earned, how items are used)  
-  - **Action Limitations**: None (e.g., actions restricted by stamina, number of jumps allowed, or cooldown time)  
-  - **Penalties for Failure**: Losing Health (e.g., losing health, resetting progress, time penalties)  
-- **Conflict**: Time limit and enemies (e.g., time limits, enemies, environmental obstacles)  
-- **Boundaries**: Limited world (e.g., physical boundaries, level limits, restricted actions)  
+  - **Resource Usage**: Parts are used to make instruments  
+  - **Action Limitations**: Takes time to pick up parts 
+  - **Penalties for Failure**: Losing Health when attacked  
+- **Conflict**: Time limit and enemies, weight from carrying too much
+- **Boundaries**: Limited world 
 - **Outcomes**:  
-  - **Winning Conditions**: Making all of theintruments (e.g., completing a level, defeating a boss, achieving a high score)  
-  - **Failure Conditions**: Losing all health (e.g., losing all health, running out of time)  
-  - **Rewards**: More weapons (e.g., unlocking new levels, gaining power-ups, earning achievements)
+  - **Winning Conditions**: Making all of the instruments  
+  - **Failure Conditions**: Losing all health, time limit, making bad instruments
+  - **Rewards**: Info on more crafting recipes
 
 ---
 #### **3. Game Loop**  
 The game loop describes how players interact with the game through a cycle of actions and decisions. This section defines how players progress and repeat gameplay in your game.  
-- **Initial Action**: Enter world (e.g., start level, enter area, talk to NPC)  
-- **Player Decision**: Explore and search (e.g., solve a puzzle, fight an enemy, explore)  
-- **Result**: Find parts and enemies (e.g., gain item, unlock area, lose health)  
-- **Feedback**: Parts for their instruments (e.g., visual cues, sound effects, score updates)  
-- **Repetition**: Need to make every instrument (e.g., continue to solve puzzles, fight enemies, explore more areas)
+- **Initial Action**: Enter world 
+- **Player Decision**: Figuring out what parts the player wants to search for, explore and search, fight enemies
+- **Result**: Find parts, either from the environment or enemy drop, use them to make instruments and give them to aliens at the base
+- **Feedback**: Parts for their instruments, happy sound, progression  
+- **Repetition**: Need to make every instrument (3-8 in total)
 ---
 #### **4. Sound & Effects**  
 Sound and visual effects enhance the player's experience and make the game world feel alive. In this section, define the key effects that will bring your game to life.  
-- **Action Sound Effects**: _______ (e.g., picking up items, jumping, completing tasks)  
-- **Environmental Sounds**: _______ (e.g., nature sounds, city ambiance, background music)  
-- **Visual Effects**: _______ (e.g., particle effects, lighting on interactions, visual feedback for actions)  
-- **Optional Effects**: _______ (e.g., weather effects, unique sounds for special actions)
+- **Action Sound Effects**: Collecting, damage, crafting  
+- **Environmental Sounds**: Space ambiance, enemy noises 
+- **Visual Effects**: Glowing parts, thought bubble above aliens 
+- **Optional Effects**: Weather affects for a potential weather event 
 ---
 #### **5. User Interface**  
 The user interface (UI) is how information is presented to the player. Think about the essential screens and UI elements the player will interact with.  
-- **Main UI Elements**: _______ (e.g., score, health, inventory, timer)  
-- **Start Screen**: _______ (e.g., title, play button, options button)  
-- **End Screen**: _______ (e.g., summary of progress, achievements, final score, completion time)
+- **Main UI Elements**: Inventory, crafting menu, health, map(?), timer  
+- **Start Screen**: Title, play button 
+- **End Screen**: Completion time, thanks screen
 ---
 #### **6. Other Features**  
 This section highlights any additional features that make your game unique or add extra value to the experience.  
 - **Key Features**:  
-  - **[Feature 1]**: _______ (e.g., relaxing gameplay, puzzle-solving elements)  
-  - **[Feature 2]**: _______ (e.g., replayability, hidden objectives)  
-  - **[Feature 3]**: _______ (e.g., accessibility features, multiplayer)
+  - **[Feature 1]**: Musical theming (even the enemies are music themed) 
+  - **[Feature 2]**: Fun story (Alien is trying to get instruments to play music for his girlfriend)  
   ---
