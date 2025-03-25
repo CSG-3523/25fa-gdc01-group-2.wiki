@@ -2,9 +2,13 @@
 This section defines the basic idea of your game, including its name, genre, and overall goals. Think about what makes your game unique and what players will focus on.  
 
 **Game Title**: Ali-Instruments  
+
 **Genre**: Survival 
+
 **Core Objective**: Collect resources, defeat enemies 
+
 **Theme/Goal**: Music, exploration 
+
 **Main Gameplay Focus**: Exploration
 
 ---
