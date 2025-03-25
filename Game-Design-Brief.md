@@ -21,11 +21,9 @@ Randomly Generated Girlfriend Request: Randomized music taste for the girlfriend
 Tutorial Section: Introduces crafting and movement mechanics.
 Menu and End Scenes: Includes a main menu and a results screen showing girlfriend's happiness and player speed.
 Game Objects:
-Resource Nodes: Wood, stone, berries, water sources.
-Crafting Tools: Flint, sticks, rope, flare guns, slingshots.
+Resource Nodes: Cassetes of different genres
 Enemies: Evil Ex Boyfriends, avoid them at all costs
-Shelters and Campsites: Temporary shelters the player can build for resting and crafting.
-Health and Status Items: Bandages, food, and water to maintain survival stats.
+Shelters: Only shelter for the player is their ship.
 Game Controls:
 Movement: WASD for movement.
 Interact: E to pick up items, interact with objects.
@@ -38,13 +36,10 @@ Splash screen with game title and background music.
 Button options: Play, Options, Guide, Quit.
 Main Gameplay:
 
-The player begins by exploring the forest to gather resources like wood, food, and water.
-The game includes a day/night cycle, with nighttime posing additional survival challenges (e.g., lower visibility, cold).
-Players craft tools and shelter to survive and defend themselves against hostile wildlife.
-Randomized encounters with animals provide variety and challenge.
+The player begins by leaving their ship and entering the store. The player has to go to the correct stores and interact with them in order to collect cassetes. The player must collect ones that match the genre their girlfriend prefers. However, The girlfriend's exes will also be running around, also buying up tapes. To start building the mixtapes, the player must head back to their ship to craft it.
 End Screen:
 
-Displays the player's survival score, crafting achievements, and game stats (e.g., longest survival time).
+Displays the girlfriend's happiness and player time.
 Option to restart or quit the game.
 Game End Conditions:
-The game ends when players reach a significant survival milestone (e.g., crafting the ultimate shelter) or after a set period. Players win by successfully surviving the entire experience and crafting the ultimate defensive tool or potion.
+The game ends when the player makes the final mixtape or when the timer ends.
