@@ -1,2 +1,2 @@
 ### Core Gameplay Loop Flowchart
-![GameplayLoop drawio](https://github.com/user-attachments/assets/34007e73-5149-4941-bdca-d81aa44068db)
+![GameplayLoop drawio](https://github.com/user-attachments/assets/8d2665ec-737c-401b-8fd9-162729f72cc6)
