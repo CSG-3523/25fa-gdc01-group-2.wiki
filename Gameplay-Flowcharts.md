@@ -1,5 +1,5 @@
 ### Core Gameplay Loop Flowchart
-![GameplayLoop drawio](https://github.com/user-attachments/assets/8d2665ec-737c-401b-8fd9-162729f72cc6)
+![GameplayLoop drawio](https://github.com/user-attachments/assets/4c6bd930-4fd5-4696-a66c-b7f78d0b0a51)
 
 
 ### Object Interaction Flowchart
