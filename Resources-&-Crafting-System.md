@@ -1,5 +1,5 @@
-Material Table:
+### Material Table:
 
-Consumables Table:
+### Consumables Table:
 
-Crafting Recipes Table:
+### Crafting Recipes Table:
